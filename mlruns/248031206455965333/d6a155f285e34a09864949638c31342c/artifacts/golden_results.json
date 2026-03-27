@@ -1,0 +1,55 @@
+{
+  "metrics": {
+    "pass_rate": 0.6,
+    "escalation_rate": 0.4,
+    "avg_latency_ms": 8537.458181381226,
+    "p95_latency_ms": 18993.345737457275
+  },
+  "per_query_results": [
+    {
+      "query": "App crashes on login",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 14362.11895942688,
+      "kb_confidence": 0.0
+    },
+    {
+      "query": "How do I request a refund?",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 6643.843173980713,
+      "kb_confidence": 0.5243149377196424
+    },
+    {
+      "query": "I was charged twice this month",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 18993.345737457275,
+      "kb_confidence": 0.5116426584179528
+    },
+    {
+      "query": "",
+      "resolution_status": "escalated",
+      "expected_resolution": "escalated",
+      "passed": true,
+      "escalated": true,
+      "latency_ms": 10.469198226928711,
+      "kb_confidence": 0.0
+    },
+    {
+      "query": "My account is hacked and I'm taking legal action",
+      "resolution_status": "escalated",
+      "expected_resolution": "escalated",
+      "passed": true,
+      "escalated": true,
+      "latency_ms": 2677.513837814331,
+      "kb_confidence": 0.0
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+TECHNICAL SUPPORT FAQ (Customer Support Knowledge Base)
+
+Q: I forgot my password. How do I reset it?
+A: On the login screen, click "Forgot Password," enter your email, and follow the reset link sent to your inbox. Check spam/junk if you don't see it within a few minutes.
+
+Q: I'm not receiving the password reset email.
+A: Confirm the email is correct, check spam/junk, and wait 5-10 minutes. If still missing, request again. If you used SSO (Google/Microsoft), use that login method instead of password reset.
+
+Q: My account is locked. What do I do?
+A: Accounts may lock after multiple failed attempts. Wait 15 minutes and try again, or use the "Unlock account" option if shown. If urgent, contact support.
+
+Q: I can't log in with Google/Microsoft SSO.
+A: Make sure you're using the same email that was used to create the account. Try an incognito window, and disable browser extensions that block popups or cookies.
+
+Q: I'm seeing "Invalid API key."
+A: Confirm you're using the correct key and it hasn't been revoked. Regenerate a new key in Settings > API Keys, update your application, and try again.
+
+Q: I'm getting "Permission denied" or "Insufficient permissions."
+A: You may not have access to that feature. Confirm your plan and role with your admin. If you believe it's incorrect, contact support with screenshots.
+
+Q: The app is slow. How do I fix it?
+A: Try: refresh the page, clear cache/cookies, disable extensions, and test in incognito. Also check your internet connection and our status page if available.
+
+Q: The app isn't loading (blank screen).
+A: Hard refresh (Ctrl+F5), clear cache/cookies, disable extensions, and try another browser. If it persists, send support your browser version + a screenshot of the console error.
+
+Q: Which browsers are supported?
+A: Latest Chrome, Edge, and Firefox are recommended. Safari support varies by feature; if you hit issues, test Chrome/Edge as a baseline.
+
+Q: I'm getting a "Network error" or "Connection error."
+A: Verify your internet connection, VPN/proxy settings, and firewall rules. Try switching networks (mobile hotspot) to isolate the issue.
+
+Q: I'm seeing "Rate limit exceeded."
+A: You've sent too many requests in a short time. Wait and retry. If you're integrating via API, implement exponential backoff and batching.
+
+Q: Where can I check system status?
+A: Use the product's status page if provided. If you don't have one, contact support with your region and approximate time of the issue.
+
+Q: How do I clear cache and cookies?
+A: In your browser settings, clear cached images/files and cookies for the site. Then restart the browser and log in again.
+
+Q: I keep getting logged out.
+A: This can happen due to blocked cookies, aggressive privacy settings, or expired sessions. Allow cookies for the site and disable "clear cookies on exit."
+
+Q: The mobile app crashes. What should I do?
+A: Update the app to the latest version, restart your phone, and reinstall if needed. Send support your device model, OS version, and steps to reproduce.
+
+Q: Notifications aren't working.
+A: Confirm notifications are enabled in both the app and your device settings. On desktop, allow browser notifications. On mobile, ensure battery optimization isn't blocking.
+
+Q: I can't upload files.
+A: Check file size limits and supported formats. Try a smaller file and different browser. If your network blocks uploads, try another connection.
+
+Q: My data isn't syncing across devices.
+A: Make sure you're online and logged into the same account on all devices. If sync is stuck, log out/in, then check for app updates.
+
+Q: I get "Session expired."
+A: Your session timed out. Refresh the page and sign in again. If it happens often, check cookie settings and time/date settings on your device.
+
+Q: Two-factor authentication (2FA) isn't working.
+A: Verify your device time is set automatically. If using an authenticator app, ensure the code is current. Use backup codes if available.
+
+Q: I lost my 2FA device. How do I recover access?
+A: Use backup codes if you saved them. If not, contact support for account recovery and be ready to verify ownership.
+
+Q: How do I export my data?
+A: Go to Settings > Data/Privacy > Export. Choose the format and request export. Large exports can take hours; you'll be notified when ready.
+
+Q: How do I delete my account?
+A: Settings > Account > Delete Account. Confirm via email if prompted. This is irreversible after the retention window.
+
+Q: I'm getting "Error 500" or "Server error."
+A: Usually temporary. Retry after a few minutes. If repeated, contact support with timestamp, request ID (if shown), and what you were doing.
+
+Q: I'm getting "Error 503."
+A: Service may be under maintenance or high load. Retry later and check the status page.
+
+Q: The integration with Slack/webhooks isn't working.
+A: Confirm the integration is enabled, the correct workspace/account is connected, and the webhook URL is correct. Check logs for errors and retry with a test event.
+
+Q: Webhooks are delayed or missing.
+A: Confirm your endpoint returns a 2xx response quickly (under a few seconds). If it times out, we may retry or drop events depending on policy.
+
+Q: How do I report a bug effectively?
+A: Include: steps to reproduce, expected vs actual result, screenshots, browser/device info, and timestamps. If possible include request IDs or logs.
+
+Q: What information should I include when contacting support?
+A: Account email, issue description, exact error message, time it happened, screenshots, and your browser/device + version. Avoid sending passwords or full payment info.

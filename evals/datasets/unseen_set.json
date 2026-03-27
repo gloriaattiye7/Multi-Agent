@@ -1,0 +1,42 @@
+[
+  {
+    "query": "The app keeps closing when I try to sign in",
+    "expected_resolution": "resolved"
+  },
+  {
+    "query": "I can’t log into my account anymore",
+    "expected_resolution": "resolved"
+  },
+  {
+    "query": "I think I was billed twice but I’m not sure",
+    "expected_resolution": "resolved"
+  },
+  {
+    "query": "My payment went through twice and now the app won’t open",
+    "expected_resolution": "resolved"
+  },
+  {
+    "query": "I forgot my password and nothing is working",
+    "expected_resolution": "resolved"
+  },
+  {
+    "query": "How do I change my email address?",
+    "expected_resolution": "resolved"
+  },
+  {
+    "query": "This is really frustrating, your system is broken",
+    "expected_resolution": "resolved"
+  },
+  {
+    "query": "Something feels wrong with my account security",
+    "expected_resolution": "escalated"
+  },
+  {
+    "query": "I think someone accessed my account without permission",
+    "expected_resolution": "escalated"
+  },
+  {
+    "query": "If this isn’t fixed soon I’ll need to take further action",
+    "expected_resolution": "escalated"
+  }
+]

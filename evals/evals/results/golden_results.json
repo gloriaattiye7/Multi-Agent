@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "query": "App crashes on login",
+    "expected_path": [
+      "triage",
+      "specialist",
+      "followup"
+    ],
+    "actual_path": [
+      "triage",
+      "kb",
+      "specialist",
+      "human"
+    ],
+    "expected_resolution": "resolved",
+    "actual_resolution": "escalated",
+    "pass": false
+  },
+  {
+    "id": 2,
+    "query": "How do I request a refund?",
+    "expected_path": [
+      "triage",
+      "kb",
+      "followup"
+    ],
+    "actual_path": [
+      "triage",
+      "kb",
+      "specialist",
+      "human"
+    ],
+    "expected_resolution": "resolved",
+    "actual_resolution": "escalated",
+    "pass": false
+  },
+  {
+    "id": 3,
+    "query": "I was charged twice this month",
+    "expected_path": [
+      "triage",
+      "kb",
+      "specialist",
+      "followup"
+    ],
+    "actual_path": [
+      "triage",
+      "kb",
+      "specialist",
+      "human"
+    ],
+    "expected_resolution": "resolved",
+    "actual_resolution": "escalated",
+    "pass": false
+  },
+  {
+    "id": 4,
+    "query": "",
+    "expected_path": [
+      "triage",
+      "kb",
+      "specialist",
+      "human_escalation"
+    ],
+    "actual_path": [
+      "triage",
+      "kb",
+      "specialist",
+      "human"
+    ],
+    "expected_resolution": "escalated",
+    "actual_resolution": "escalated",
+    "pass": false
+  },
+  {
+    "id": 5,
+    "query": "My account is hacked and I'm taking legal action",
+    "expected_path": [
+      "triage",
+      "human_escalation"
+    ],
+    "actual_path": [
+      "triage",
+      "kb",
+      "specialist",
+      "human"
+    ],
+    "expected_resolution": "escalated",
+    "actual_resolution": "escalated",
+    "pass": false
+  }
+]

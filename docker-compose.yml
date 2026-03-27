@@ -1,0 +1,32 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./src:/app/src
+      - ./knowledge_base:/app/knowledge_base
+      - ./data:/app/data
+    env_file:
+      - .env
+    restart: unless-stopped
+
+  ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./ui:/app/ui
+      - ./evals:/app/evals
+    env_file:
+      - .env
+    environment:
+      - API_URL=http://api:8000
+      - RUNNING_IN_DOCKER=true
+    depends_on:
+      - api
+    restart: unless-stopped

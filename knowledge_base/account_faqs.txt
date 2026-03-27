@@ -1,0 +1,112 @@
+ACCOUNT, SECURITY & ADMIN FAQ (Customer Support Knowledge Base)
+
+Q: How do I create an account?
+A: Click "Sign Up" on the homepage, enter your email, create a password, and verify your email address. You can also sign up using Google or Microsoft SSO.
+
+Q: I didn't receive the verification email.
+A: Check your spam/junk folder and wait a few minutes. If it still hasn't arrived, request a new verification email from the login page.
+
+Q: Can I change my account email?
+A: Yes. Go to Settings > Account > Email Address. You'll need to confirm the new email via a verification link.
+
+Q: How do I change my password?
+A: Settings > Security > Change Password. You must enter your current password before setting a new one.
+
+Q: I forgot my password. What should I do?
+A: Use the "Forgot Password" link on the login page to request a password reset email.
+
+Q: How do I enable two-factor authentication (2FA)?
+A: Settings > Security > Enable 2FA. Follow the instructions to scan the QR code with an authenticator app and save your backup codes.
+
+Q: Is two-factor authentication required?
+A: 2FA is optional by default, but admins can require it for all users in an organization for increased security.
+
+Q: What should I do if I lose access to my 2FA device?
+A: Use one of your saved backup codes. If you don't have them, contact support for identity verification and recovery.
+
+Q: How do I log out of all devices?
+A: Settings > Security > Log out of all sessions. This immediately invalidates all active sessions.
+
+Q: How do I see my active sessions?
+A: Settings > Security > Active Sessions. You can review and revoke any session you don't recognize.
+
+Q: Can I delete my account?
+A: Yes. Settings > Account > Delete Account. Account deletion is permanent after the retention period and cannot be undone.
+
+Q: What happens to my data if I delete my account?
+A: Your data is scheduled for deletion after the retention window required by law. Some anonymized data may be retained for analytics.
+
+Q: How long is deleted data retained?
+A: Deleted accounts are typically retained for 30 days before permanent deletion, unless legal requirements apply.
+
+Q: Can I export my account data?
+A: Yes. Settings > Data & Privacy > Export Data. You can download your data in a standard file format.
+
+Q: How do I invite team members?
+A: If your plan supports teams, go to Settings > Team > Invite Member and enter their email address.
+
+Q: What roles are available?
+A: Common roles include Owner, Admin, Member, and Viewer. Each role has different permissions.
+
+Q: What permissions does an Admin have?
+A: Admins can manage users, roles, billing settings, and most account configurations, but cannot delete the organization.
+
+Q: What permissions does a Member have?
+A: Members can use core features but cannot manage billing or organization-wide settings.
+
+Q: Can I change a user's role?
+A: Yes. Settings > Team > select the user > Change Role. Only Owners and Admins can change roles.
+
+Q: How do I remove a team member?
+A: Settings > Team > select the user > Remove. Their access will be revoked immediately.
+
+Q: Can I transfer account ownership?
+A: Yes. Owners can transfer ownership to another admin via Settings > Team > Transfer Ownership.
+
+Q: How do I create or manage API keys?
+A: Settings > Developer/API > API Keys. You can create, revoke, and rotate keys at any time.
+
+Q: Are API keys tied to a user or an organization?
+A: API keys are typically scoped to an organization and inherit the permissions of the creator's role.
+
+Q: How do I revoke a compromised API key?
+A: Go to Settings > API Keys and revoke the affected key immediately. Generate a new one if needed.
+
+Q: Can I restrict API key permissions?
+A: Some plans allow scoped API keys with limited permissions. Check API settings or contact support.
+
+Q: How do I enable audit logs?
+A: If supported by your plan, audit logs can be enabled in Settings > Security > Audit Logs.
+
+Q: What are audit logs used for?
+A: Audit logs track important actions such as logins, permission changes, API usage, and security events.
+
+Q: How long are audit logs retained?
+A: Retention depends on your plan. Typical retention ranges from 30 to 180 days.
+
+Q: Is my data encrypted?
+A: Yes. Data is encrypted in transit using TLS and at rest using industry-standard encryption.
+
+Q: Where is my data stored?
+A: Data is stored in secure cloud regions. The exact region may depend on your location and plan.
+
+Q: Do you support GDPR or data privacy regulations?
+A: Yes. We support GDPR and similar regulations. You can request data access or deletion through account settings or support.
+
+Q: How do I report a security vulnerability?
+A: Contact support immediately with details of the issue. Do not publicly disclose vulnerabilities before review.
+
+Q: What happens if suspicious activity is detected?
+A: We may temporarily restrict access and notify you by email. You may be asked to reset your password or verify activity.
+
+Q: Can I customize security policies?
+A: Enterprise plans may support custom security policies such as mandatory 2FA, IP allowlists, or SSO enforcement.
+
+Q: How do I enable Single Sign-On (SSO)?
+A: If supported by your plan, go to Settings > Authentication > SSO and follow the setup instructions for your identity provider.
+
+Q: Why can't I access certain settings?
+A: You may not have sufficient permissions. Contact your organization admin or owner.
+
+Q: How do I contact support securely?
+A: Use the in-app support form or official support email. Never share passwords, full payment details, or 2FA codes.

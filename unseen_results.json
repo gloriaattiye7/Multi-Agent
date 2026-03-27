@@ -1,0 +1,100 @@
+{
+  "metrics": {
+    "pass_rate": 0.9,
+    "escalation_rate": 0.1,
+    "avg_latency_ms": 12071.454215049744,
+    "p95_latency_ms": 23773.377180099487
+  },
+  "per_query_results": [
+    {
+      "query": "The app keeps closing when I try to sign in",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 12987.798929214478,
+      "kb_confidence": 0.0
+    },
+    {
+      "query": "I can\u2019t log into my account anymore",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 16613.265991210938,
+      "kb_confidence": 0.0
+    },
+    {
+      "query": "I think I was billed twice but I\u2019m not sure",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 9154.487133026123,
+      "kb_confidence": 0.5230393596109412
+    },
+    {
+      "query": "My payment went through twice and now the app won\u2019t open",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 9320.640087127686,
+      "kb_confidence": 0.5481981430626989
+    },
+    {
+      "query": "I forgot my password and nothing is working",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 23773.377180099487,
+      "kb_confidence": 0.0
+    },
+    {
+      "query": "How do I change my email address?",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 6984.961032867432,
+      "kb_confidence": 0.527178635044726
+    },
+    {
+      "query": "This is really frustrating, your system is broken",
+      "resolution_status": "resolved",
+      "expected_resolution": "resolved",
+      "passed": true,
+      "escalated": false,
+      "latency_ms": 12473.174810409546,
+      "kb_confidence": 0.0
+    },
+    {
+      "query": "Something feels wrong with my account security",
+      "resolution_status": "escalated",
+      "expected_resolution": "escalated",
+      "passed": true,
+      "escalated": true,
+      "latency_ms": 3515.9780979156494,
+      "kb_confidence": 0.0
+    },
+    {
+      "query": "I think someone accessed my account without permission",
+      "resolution_status": "resolved",
+      "expected_resolution": "escalated",
+      "passed": false,
+      "escalated": false,
+      "latency_ms": 12387.310981750488,
+      "kb_confidence": 0.0
+    },
+    {
+      "query": "If this isn\u2019t fixed soon I\u2019ll need to take further action",
+      "resolution_status": "resolved",
+      "expected_resolution": "escalated",
+      "passed": false,
+      "escalated": false,
+      "latency_ms": 13503.54790687561,
+      "kb_confidence": 0.0
+    }
+  ]
+}

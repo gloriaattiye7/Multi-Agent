@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/riiahgee/PycharmProjects/multi-agent/mlruns/248031206455965333/aeaed87d1410446a9fcb7b24e19e722a/artifacts
+end_time: 1766337833447
+entry_point_name: ''
+experiment_id: '248031206455965333'
+lifecycle_stage: active
+run_id: aeaed87d1410446a9fcb7b24e19e722a
+run_name: router_v3_20251221_182353
+run_uuid: aeaed87d1410446a9fcb7b24e19e722a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766337833222
+status: 4
+tags: []
+user_id: riiahgee

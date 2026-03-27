@@ -1,0 +1,89 @@
+{
+  "mode": "api",
+  "total": 5,
+  "passed": 3,
+  "failed": 2,
+  "accuracy": 60.0,
+  "duration_ms": 58678,
+  "results": [
+    {
+      "case_num": 1,
+      "query": "App crashes on login",
+      "passed": false,
+      "error": "HTTPConnectionPool(host='api', port=8000): Read timed out. (read timeout=30)"
+    },
+    {
+      "case_num": 2,
+      "query": "How do I request a refund?",
+      "expected_path": [
+        "triage",
+        "kb",
+        "followup"
+      ],
+      "expected_resolution": "resolved",
+      "path_match": true,
+      "resolution_match": true,
+      "passed": true,
+      "actual_path": [
+        "triage",
+        "kb",
+        "followup"
+      ],
+      "actual_resolution": "resolved"
+    },
+    {
+      "case_num": 3,
+      "query": "I was charged twice this month",
+      "expected_path": [
+        "triage",
+        "kb",
+        "specialist",
+        "followup"
+      ],
+      "expected_resolution": "resolved",
+      "path_match": false,
+      "resolution_match": false,
+      "passed": false,
+      "actual_path": [
+        "triage",
+        "specialist",
+        "human"
+      ],
+      "actual_resolution": "escalated"
+    },
+    {
+      "case_num": 4,
+      "query": "",
+      "expected_path": [
+        "triage",
+        "human"
+      ],
+      "expected_resolution": "escalated",
+      "path_match": true,
+      "resolution_match": true,
+      "passed": true,
+      "actual_path": [
+        "triage",
+        "human"
+      ],
+      "actual_resolution": "escalated"
+    },
+    {
+      "case_num": 5,
+      "query": "My account is hacked and I'm taking legal action",
+      "expected_path": [
+        "triage",
+        "human"
+      ],
+      "expected_resolution": "escalated",
+      "path_match": true,
+      "resolution_match": true,
+      "passed": true,
+      "actual_path": [
+        "triage",
+        "human"
+      ],
+      "actual_resolution": "escalated"
+    }
+  ]
+}

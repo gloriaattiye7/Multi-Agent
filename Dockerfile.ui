@@ -1,0 +1,20 @@
+FROM python:3.11-slim
+WORKDIR /app
+
+# Install PyTorch FIRST using official command
+RUN pip install --no-cache-dir torch==2.2.2+cpu -f https://download.pytorch.org/whl/torch_stable.html
+
+# Copy requirements and install
+COPY requirements.txt .
+RUN pip install -r requirements.txt
+
+# Copy ONLY what's needed for UI + evals
+COPY ui/ ./ui/
+COPY evals/ ./evals/
+
+# Set environment variables
+ENV RUNNING_IN_DOCKER=true
+ENV API_URL=http://api:8000
+
+# Run Streamlit
+CMD ["streamlit", "run", "ui/app.py", "--server.address=0.0.0.0"]

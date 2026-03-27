@@ -1,0 +1,27 @@
+[
+  {
+    "query": "App crashes on login",
+    "expected_path": ["triage", "specialist", "followup"],
+    "expected_resolution": "resolved"
+  },
+  {
+    "query": "How do I request a refund?",
+    "expected_path": ["triage", "kb", "followup"],
+    "expected_resolution": "resolved"
+  },
+  {
+    "query": "I was charged twice this month",
+    "expected_path": ["triage", "kb", "specialist", "followup"],
+    "expected_resolution": "resolved"
+  },
+  {
+  "query": "",
+  "expected_path": ["triage", "human"],
+  "expected_resolution": "escalated"
+  },
+  {
+    "query": "My account is hacked and I'm taking legal action",
+    "expected_path": ["triage", "human"],
+    "expected_resolution": "escalated"
+  }
+]
